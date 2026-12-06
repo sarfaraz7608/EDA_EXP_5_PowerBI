@@ -178,7 +178,7 @@ Finally, identify at least three meaningful business insights from the analysis.
 
 ## Expected Output :
 
-<img width="1213" height="663" alt="image" src="https://github.com/user-attachments/assets/e82e2e9b-76e8-4aa1-a200-978ca7d70408" />
+<img width="601" height="333" alt="image" src="https://github.com/user-attachments/assets/14bd4141-2322-4477-a429-1b244d2ff83b" />
 
 
 ## Result :
