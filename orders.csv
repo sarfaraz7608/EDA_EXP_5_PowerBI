@@ -1,0 +1,1501 @@
+order_id,customer_id,order_date,sales_channel,payment_method
+1,368,01-02-2025,Marketplace,Debit Card
+2,195,04-03-2025,Marketplace,Credit Card
+3,218,25-11-2025,Website,Credit Card
+4,342,05-05-2025,Mobile App,PayPal
+5,211,05-02-2025,Mobile App,PayPal
+6,222,30-04-2025,Retail,Credit Card
+7,3,22-05-2025,Mobile App,Credit Card
+8,554,09-05-2025,Mobile App,Credit Card
+9,27,09-03-2025,Website,Debit Card
+10,244,29-10-2025,Retail,Credit Card
+11,179,16-05-2025,Website,Credit Card
+12,432,27-09-2025,Website,PayPal
+13,66,01-09-2025,Marketplace,Debit Card
+14,526,31-10-2025,Website,Debit Card
+15,516,24-04-2025,Website,PayPal
+16,534,04-06-2025,Marketplace,PayPal
+17,32,01-02-2025,Marketplace,Debit Card
+18,437,18-12-2025,Website,Debit Card
+19,455,07-02-2025,Website,Debit Card
+20,152,03-02-2025,Mobile App,Debit Card
+21,600,08-10-2025,Retail,Debit Card
+22,544,31-05-2025,Marketplace,PayPal
+23,441,20-02-2025,Website,PayPal
+24,565,21-04-2025,Marketplace,Debit Card
+25,234,31-07-2025,Retail,Debit Card
+26,409,01-08-2025,Website,Debit Card
+27,438,10-06-2025,Retail,Debit Card
+28,157,18-12-2025,Marketplace,Credit Card
+29,94,13-02-2025,Website,Debit Card
+30,99,10-07-2025,Mobile App,PayPal
+31,62,28-10-2025,Retail,PayPal
+32,126,30-07-2025,Retail,PayPal
+33,434,27-01-2025,Retail,PayPal
+34,320,30-06-2025,Website,PayPal
+35,520,19-04-2025,Mobile App,PayPal
+36,494,25-04-2025,Website,Debit Card
+37,570,08-07-2025,Website,Debit Card
+38,588,26-04-2025,Marketplace,PayPal
+39,571,14-01-2025,Retail,Credit Card
+40,185,20-05-2025,Retail,Debit Card
+41,360,04-01-2025,Mobile App,Credit Card
+42,580,03-12-2025,Marketplace,Credit Card
+43,146,21-11-2025,Website,Credit Card
+44,544,21-04-2025,Marketplace,Debit Card
+45,465,24-06-2025,Mobile App,Debit Card
+46,320,16-06-2025,Website,Credit Card
+47,160,22-03-2025,Website,PayPal
+48,84,20-05-2025,Marketplace,PayPal
+49,435,06-09-2025,Marketplace,Debit Card
+50,280,21-04-2025,Website,Debit Card
+51,441,26-02-2025,Retail,PayPal
+52,499,27-09-2025,Retail,Credit Card
+53,226,22-07-2025,Website,Credit Card
+54,210,04-06-2025,Mobile App,Credit Card
+55,262,29-05-2025,Retail,Credit Card
+56,8,12-09-2025,Marketplace,Credit Card
+57,133,14-07-2025,Mobile App,PayPal
+58,573,09-12-2025,Retail,Credit Card
+59,407,22-01-2025,Marketplace,Credit Card
+60,471,09-02-2025,Retail,PayPal
+61,440,21-10-2025,Marketplace,PayPal
+62,428,29-05-2025,Website,Debit Card
+63,22,16-06-2025,Mobile App,PayPal
+64,472,20-12-2025,Retail,Credit Card
+65,448,24-02-2025,Mobile App,Debit Card
+66,411,26-09-2025,Website,Debit Card
+67,318,23-06-2025,Mobile App,Debit Card
+68,173,09-02-2025,Website,PayPal
+69,523,10-04-2025,Retail,Debit Card
+70,152,01-05-2025,Website,Credit Card
+71,263,12-04-2025,Mobile App,PayPal
+72,157,02-12-2025,Website,Credit Card
+73,506,26-08-2025,Marketplace,PayPal
+74,579,26-11-2025,Retail,PayPal
+75,324,19-03-2025,Marketplace,Credit Card
+76,481,15-08-2025,Retail,Debit Card
+77,58,30-06-2025,Website,Debit Card
+78,473,20-08-2025,Website,Credit Card
+79,378,27-05-2025,Website,PayPal
+80,93,11-11-2025,Marketplace,Debit Card
+81,595,11-10-2025,Website,Debit Card
+82,586,30-11-2025,Mobile App,Debit Card
+83,488,14-09-2025,Mobile App,Credit Card
+84,462,22-02-2025,Retail,PayPal
+85,87,16-09-2025,Mobile App,Credit Card
+86,254,29-12-2025,Marketplace,Debit Card
+87,537,25-09-2025,Mobile App,Debit Card
+88,382,25-05-2025,Marketplace,Debit Card
+89,347,14-12-2025,Website,PayPal
+90,343,03-02-2025,Retail,Credit Card
+91,572,14-12-2025,Marketplace,Debit Card
+92,259,03-12-2025,Mobile App,Debit Card
+93,84,26-10-2025,Mobile App,Debit Card
+94,318,02-12-2025,Marketplace,Credit Card
+95,87,08-06-2025,Marketplace,PayPal
+96,337,07-03-2025,Website,PayPal
+97,434,18-09-2025,Retail,Credit Card
+98,372,08-06-2025,Mobile App,Credit Card
+99,350,06-09-2025,Mobile App,Credit Card
+100,141,21-03-2025,Website,Debit Card
+101,104,17-09-2025,Website,PayPal
+102,345,13-11-2025,Mobile App,PayPal
+103,386,20-03-2025,Mobile App,Credit Card
+104,170,13-08-2025,Website,Debit Card
+105,374,13-12-2025,Mobile App,Debit Card
+106,292,18-08-2025,Mobile App,PayPal
+107,245,08-06-2025,Marketplace,Credit Card
+108,377,14-12-2025,Marketplace,Debit Card
+109,289,15-07-2025,Marketplace,Credit Card
+110,205,06-11-2025,Mobile App,Debit Card
+111,54,25-11-2025,Marketplace,Debit Card
+112,568,22-02-2025,Website,Debit Card
+113,86,24-03-2025,Retail,Debit Card
+114,526,17-03-2025,Marketplace,Credit Card
+115,228,19-08-2025,Retail,Credit Card
+116,425,28-01-2025,Marketplace,PayPal
+117,383,01-05-2025,Marketplace,Credit Card
+118,384,25-04-2025,Website,Debit Card
+119,102,01-01-2026,Retail,Credit Card
+120,141,20-01-2025,Retail,Debit Card
+121,143,28-12-2025,Marketplace,Debit Card
+122,6,10-02-2025,Website,Debit Card
+123,221,18-03-2025,Marketplace,Credit Card
+124,296,02-05-2025,Retail,Credit Card
+125,49,03-05-2025,Marketplace,PayPal
+126,469,02-02-2025,Website,Debit Card
+127,549,09-01-2025,Mobile App,PayPal
+128,148,30-05-2025,Marketplace,Credit Card
+129,362,04-05-2025,Marketplace,Credit Card
+130,88,26-09-2025,Retail,Credit Card
+131,539,06-10-2025,Website,Debit Card
+132,482,23-01-2025,Marketplace,Debit Card
+133,260,09-01-2025,Retail,Credit Card
+134,354,04-05-2025,Website,PayPal
+135,341,10-03-2025,Website,Debit Card
+136,560,23-06-2025,Mobile App,PayPal
+137,476,23-12-2025,Marketplace,PayPal
+138,187,11-03-2025,Website,PayPal
+139,469,19-01-2025,Retail,Credit Card
+140,45,13-04-2025,Website,Debit Card
+141,318,21-09-2025,Marketplace,PayPal
+142,485,10-05-2025,Website,PayPal
+143,196,27-05-2025,Retail,Credit Card
+144,340,20-05-2025,Website,Debit Card
+145,448,24-07-2025,Marketplace,Debit Card
+146,348,06-04-2025,Marketplace,PayPal
+147,510,08-07-2025,Retail,Credit Card
+148,435,10-02-2025,Marketplace,PayPal
+149,185,07-10-2025,Retail,Debit Card
+150,106,10-02-2025,Retail,PayPal
+151,303,06-06-2025,Marketplace,PayPal
+152,437,27-03-2025,Marketplace,Debit Card
+153,458,22-01-2025,Retail,PayPal
+154,446,21-05-2025,Website,Credit Card
+155,416,06-07-2025,Mobile App,Credit Card
+156,147,08-11-2025,Marketplace,Credit Card
+157,130,04-02-2025,Mobile App,PayPal
+158,376,05-07-2025,Marketplace,PayPal
+159,34,06-11-2025,Mobile App,PayPal
+160,461,09-07-2025,Retail,Debit Card
+161,79,21-10-2025,Mobile App,PayPal
+162,376,23-07-2025,Retail,PayPal
+163,286,08-05-2025,Website,Credit Card
+164,191,13-09-2025,Marketplace,PayPal
+165,121,15-05-2025,Retail,PayPal
+166,457,20-04-2025,Retail,PayPal
+167,503,13-04-2025,Website,Credit Card
+168,76,20-08-2025,Mobile App,PayPal
+169,456,14-02-2025,Retail,PayPal
+170,356,30-12-2025,Website,PayPal
+171,556,29-05-2025,Retail,Credit Card
+172,179,05-07-2025,Mobile App,Credit Card
+173,206,13-03-2025,Mobile App,Debit Card
+174,27,04-07-2025,Retail,Debit Card
+175,565,08-03-2025,Website,Credit Card
+176,317,23-07-2025,Marketplace,PayPal
+177,421,29-07-2025,Website,Credit Card
+178,325,25-11-2025,Website,Debit Card
+179,478,15-12-2025,Retail,Credit Card
+180,565,24-11-2025,Mobile App,Credit Card
+181,444,15-09-2025,Website,Credit Card
+182,531,20-03-2025,Retail,Credit Card
+183,166,15-06-2025,Mobile App,Debit Card
+184,532,26-05-2025,Website,Debit Card
+185,202,22-11-2025,Retail,Credit Card
+186,311,11-11-2025,Website,PayPal
+187,173,31-10-2025,Mobile App,Credit Card
+188,346,16-10-2025,Website,Credit Card
+189,84,24-01-2025,Retail,PayPal
+190,216,20-10-2025,Marketplace,PayPal
+191,32,12-09-2025,Retail,PayPal
+192,310,05-09-2025,Mobile App,PayPal
+193,416,02-06-2025,Marketplace,Credit Card
+194,62,22-03-2025,Marketplace,Debit Card
+195,496,26-08-2025,Mobile App,Debit Card
+196,148,10-06-2025,Retail,PayPal
+197,354,24-07-2025,Mobile App,Debit Card
+198,528,15-10-2025,Website,Debit Card
+199,248,27-08-2025,Website,Debit Card
+200,461,07-05-2025,Mobile App,Credit Card
+201,52,29-05-2025,Marketplace,PayPal
+202,429,08-05-2025,Mobile App,Debit Card
+203,592,10-06-2025,Mobile App,Credit Card
+204,511,21-09-2025,Marketplace,Debit Card
+205,316,12-09-2025,Website,Credit Card
+206,403,16-09-2025,Marketplace,Credit Card
+207,221,26-10-2025,Retail,Credit Card
+208,52,25-05-2025,Marketplace,PayPal
+209,482,27-05-2025,Website,Credit Card
+210,442,10-03-2025,Retail,PayPal
+211,375,26-07-2025,Retail,Credit Card
+212,411,27-01-2025,Mobile App,Debit Card
+213,567,28-05-2025,Website,Debit Card
+214,517,19-08-2025,Retail,PayPal
+215,122,07-03-2025,Website,Debit Card
+216,383,23-06-2025,Retail,Credit Card
+217,204,05-11-2025,Marketplace,PayPal
+218,42,24-01-2025,Website,Credit Card
+219,342,31-08-2025,Marketplace,Credit Card
+220,528,13-03-2025,Retail,PayPal
+221,327,25-03-2025,Marketplace,PayPal
+222,307,31-10-2025,Retail,PayPal
+223,522,30-09-2025,Marketplace,PayPal
+224,577,03-06-2025,Marketplace,Credit Card
+225,378,19-06-2025,Website,Debit Card
+226,598,07-06-2025,Website,PayPal
+227,486,16-05-2025,Mobile App,PayPal
+228,53,26-10-2025,Marketplace,Credit Card
+229,537,19-11-2025,Marketplace,Credit Card
+230,249,17-01-2025,Website,Credit Card
+231,20,14-08-2025,Retail,Debit Card
+232,156,31-07-2025,Mobile App,Debit Card
+233,514,10-11-2025,Marketplace,PayPal
+234,64,28-12-2025,Mobile App,PayPal
+235,213,15-10-2025,Retail,PayPal
+236,490,27-09-2025,Marketplace,Debit Card
+237,178,24-08-2025,Retail,PayPal
+238,363,13-12-2025,Retail,PayPal
+239,496,09-04-2025,Mobile App,Debit Card
+240,572,02-06-2025,Mobile App,Debit Card
+241,296,27-12-2025,Mobile App,PayPal
+242,501,12-06-2025,Marketplace,Debit Card
+243,574,21-05-2025,Retail,Credit Card
+244,588,13-12-2025,Marketplace,Debit Card
+245,354,16-03-2025,Retail,Credit Card
+246,295,01-01-2026,Website,Debit Card
+247,453,02-12-2025,Retail,PayPal
+248,491,20-04-2025,Mobile App,PayPal
+249,278,15-10-2025,Retail,Credit Card
+250,112,12-11-2025,Mobile App,Credit Card
+251,52,09-12-2025,Mobile App,PayPal
+252,239,27-01-2025,Website,Debit Card
+253,339,30-08-2025,Website,PayPal
+254,141,03-01-2025,Mobile App,Debit Card
+255,488,02-09-2025,Mobile App,Debit Card
+256,329,27-05-2025,Website,Credit Card
+257,588,29-04-2025,Website,Credit Card
+258,428,01-04-2025,Website,Debit Card
+259,508,06-04-2025,Retail,Credit Card
+260,10,02-06-2025,Website,Debit Card
+261,292,21-08-2025,Marketplace,Credit Card
+262,517,28-08-2025,Retail,Credit Card
+263,116,19-06-2025,Mobile App,PayPal
+264,470,28-11-2025,Retail,PayPal
+265,191,08-01-2025,Retail,Debit Card
+266,582,12-12-2025,Mobile App,Credit Card
+267,416,07-08-2025,Retail,Credit Card
+268,411,09-12-2025,Website,Credit Card
+269,144,02-09-2025,Retail,Credit Card
+270,7,14-05-2025,Marketplace,Credit Card
+271,458,17-05-2025,Retail,Debit Card
+272,597,21-10-2025,Website,Debit Card
+273,369,21-12-2025,Mobile App,Credit Card
+274,122,27-08-2025,Retail,Credit Card
+275,416,18-12-2025,Retail,PayPal
+276,121,24-11-2025,Retail,Debit Card
+277,227,23-04-2025,Mobile App,Debit Card
+278,157,21-08-2025,Retail,Debit Card
+279,563,30-08-2025,Mobile App,Credit Card
+280,84,27-09-2025,Marketplace,PayPal
+281,371,09-02-2025,Website,Credit Card
+282,561,16-09-2025,Mobile App,PayPal
+283,550,18-03-2025,Mobile App,Debit Card
+284,533,15-08-2025,Website,PayPal
+285,211,26-10-2025,Marketplace,Credit Card
+286,523,17-08-2025,Website,Debit Card
+287,136,20-09-2025,Marketplace,Debit Card
+288,578,30-01-2025,Marketplace,PayPal
+289,316,12-01-2025,Marketplace,Debit Card
+290,4,22-04-2025,Website,Credit Card
+291,434,26-06-2025,Website,PayPal
+292,62,05-02-2025,Marketplace,Credit Card
+293,294,29-07-2025,Mobile App,Credit Card
+294,431,11-07-2025,Marketplace,Debit Card
+295,387,12-07-2025,Website,PayPal
+296,553,10-03-2025,Retail,Credit Card
+297,183,03-10-2025,Marketplace,PayPal
+298,131,25-04-2025,Website,Credit Card
+299,306,26-08-2025,Marketplace,PayPal
+300,389,28-04-2025,Mobile App,Debit Card
+301,355,21-03-2025,Retail,Credit Card
+302,116,17-01-2025,Marketplace,PayPal
+303,17,04-05-2025,Mobile App,Credit Card
+304,104,01-11-2025,Website,Debit Card
+305,50,06-05-2025,Website,Debit Card
+306,450,30-04-2025,Mobile App,Credit Card
+307,144,15-09-2025,Retail,Credit Card
+308,590,13-06-2025,Retail,Credit Card
+309,310,15-03-2025,Mobile App,Debit Card
+310,308,21-05-2025,Website,PayPal
+311,180,17-11-2025,Marketplace,PayPal
+312,508,25-01-2025,Retail,PayPal
+313,391,26-09-2025,Retail,PayPal
+314,427,29-07-2025,Mobile App,Debit Card
+315,386,05-04-2025,Marketplace,Credit Card
+316,231,03-06-2025,Mobile App,Debit Card
+317,60,15-10-2025,Marketplace,Debit Card
+318,571,29-09-2025,Mobile App,Debit Card
+319,249,11-05-2025,Mobile App,Debit Card
+320,81,19-08-2025,Retail,Credit Card
+321,549,08-04-2025,Website,Debit Card
+322,387,11-12-2025,Website,Credit Card
+323,193,28-10-2025,Mobile App,Debit Card
+324,214,20-06-2025,Retail,Credit Card
+325,217,08-04-2025,Website,PayPal
+326,491,05-05-2025,Mobile App,Debit Card
+327,246,10-10-2025,Retail,Debit Card
+328,390,27-08-2025,Retail,Debit Card
+329,268,04-07-2025,Marketplace,Debit Card
+330,101,29-08-2025,Retail,Credit Card
+331,380,10-06-2025,Marketplace,Credit Card
+332,577,24-04-2025,Mobile App,Credit Card
+333,268,11-10-2025,Marketplace,Debit Card
+334,157,11-04-2025,Retail,Credit Card
+335,389,19-10-2025,Mobile App,Debit Card
+336,564,02-12-2025,Retail,Debit Card
+337,501,25-11-2025,Marketplace,Debit Card
+338,173,30-06-2025,Mobile App,Credit Card
+339,560,08-09-2025,Mobile App,PayPal
+340,61,26-09-2025,Website,Credit Card
+341,50,04-01-2025,Marketplace,Credit Card
+342,237,04-02-2025,Mobile App,Credit Card
+343,224,16-09-2025,Marketplace,Debit Card
+344,62,13-11-2025,Marketplace,PayPal
+345,500,09-01-2025,Website,PayPal
+346,565,30-07-2025,Website,Credit Card
+347,543,21-05-2025,Retail,Credit Card
+348,515,24-12-2025,Marketplace,Credit Card
+349,110,19-02-2025,Mobile App,Credit Card
+350,197,14-11-2025,Retail,Debit Card
+351,274,23-07-2025,Website,Debit Card
+352,416,24-08-2025,Mobile App,PayPal
+353,232,03-06-2025,Website,PayPal
+354,33,17-02-2025,Marketplace,Debit Card
+355,387,10-10-2025,Marketplace,Credit Card
+356,10,26-12-2025,Mobile App,Credit Card
+357,512,11-08-2025,Retail,PayPal
+358,98,28-09-2025,Website,Credit Card
+359,217,21-12-2025,Marketplace,Debit Card
+360,48,08-02-2025,Retail,PayPal
+361,578,03-12-2025,Website,Credit Card
+362,323,09-01-2025,Mobile App,PayPal
+363,148,31-12-2025,Marketplace,Credit Card
+364,307,25-03-2025,Mobile App,PayPal
+365,399,13-12-2025,Retail,Debit Card
+366,144,19-12-2025,Website,PayPal
+367,355,28-01-2025,Website,Debit Card
+368,238,08-02-2025,Retail,PayPal
+369,407,17-06-2025,Website,PayPal
+370,280,19-08-2025,Marketplace,Credit Card
+371,365,11-10-2025,Marketplace,Debit Card
+372,191,15-12-2025,Marketplace,Credit Card
+373,303,07-05-2025,Website,Credit Card
+374,275,20-03-2025,Marketplace,PayPal
+375,158,19-07-2025,Retail,Debit Card
+376,110,16-02-2025,Website,Debit Card
+377,456,04-07-2025,Retail,Credit Card
+378,136,14-02-2025,Mobile App,Debit Card
+379,460,13-10-2025,Marketplace,Credit Card
+380,27,15-02-2025,Retail,PayPal
+381,96,02-11-2025,Retail,Debit Card
+382,13,30-05-2025,Marketplace,Debit Card
+383,87,14-10-2025,Mobile App,PayPal
+384,534,28-03-2025,Marketplace,Credit Card
+385,143,18-05-2025,Retail,Debit Card
+386,505,16-03-2025,Website,Credit Card
+387,446,22-05-2025,Marketplace,Debit Card
+388,496,09-02-2025,Retail,Debit Card
+389,253,17-11-2025,Marketplace,PayPal
+390,201,23-08-2025,Website,Credit Card
+391,312,04-01-2025,Marketplace,Debit Card
+392,390,18-06-2025,Marketplace,Debit Card
+393,441,30-11-2025,Mobile App,Debit Card
+394,329,05-11-2025,Mobile App,Debit Card
+395,322,01-04-2025,Marketplace,Debit Card
+396,299,22-12-2025,Marketplace,PayPal
+397,249,16-06-2025,Marketplace,Debit Card
+398,403,06-07-2025,Website,PayPal
+399,205,31-10-2025,Mobile App,PayPal
+400,564,14-01-2025,Marketplace,PayPal
+401,215,13-08-2025,Retail,PayPal
+402,71,29-07-2025,Marketplace,Credit Card
+403,311,04-05-2025,Retail,PayPal
+404,158,05-08-2025,Marketplace,Credit Card
+405,460,03-11-2025,Marketplace,PayPal
+406,411,01-10-2025,Marketplace,PayPal
+407,38,04-07-2025,Website,Credit Card
+408,255,03-12-2025,Retail,Credit Card
+409,46,16-10-2025,Marketplace,Debit Card
+410,441,24-02-2025,Website,Credit Card
+411,265,24-04-2025,Mobile App,Debit Card
+412,384,20-07-2025,Marketplace,PayPal
+413,513,19-03-2025,Retail,Credit Card
+414,495,23-02-2025,Retail,Debit Card
+415,88,01-03-2025,Mobile App,Debit Card
+416,320,25-06-2025,Marketplace,Credit Card
+417,534,05-09-2025,Retail,Debit Card
+418,100,13-08-2025,Marketplace,Debit Card
+419,69,03-06-2025,Website,PayPal
+420,118,12-01-2025,Retail,PayPal
+421,112,13-12-2025,Mobile App,PayPal
+422,250,22-09-2025,Mobile App,PayPal
+423,164,19-06-2025,Marketplace,Debit Card
+424,238,27-07-2025,Mobile App,Credit Card
+425,443,22-07-2025,Website,PayPal
+426,203,19-08-2025,Marketplace,Debit Card
+427,5,27-12-2025,Mobile App,Credit Card
+428,286,27-12-2025,Website,PayPal
+429,105,02-10-2025,Mobile App,Debit Card
+430,334,11-04-2025,Marketplace,Credit Card
+431,269,10-12-2025,Marketplace,PayPal
+432,321,02-11-2025,Marketplace,PayPal
+433,402,28-10-2025,Website,Debit Card
+434,361,23-08-2025,Mobile App,PayPal
+435,305,11-11-2025,Website,PayPal
+436,138,10-06-2025,Website,Credit Card
+437,313,01-03-2025,Mobile App,Debit Card
+438,145,19-09-2025,Marketplace,Debit Card
+439,142,22-10-2025,Marketplace,Debit Card
+440,191,07-09-2025,Mobile App,PayPal
+441,171,08-09-2025,Retail,Credit Card
+442,192,11-06-2025,Marketplace,PayPal
+443,55,03-07-2025,Website,Debit Card
+444,140,10-04-2025,Marketplace,PayPal
+445,518,01-12-2025,Marketplace,Debit Card
+446,504,01-08-2025,Marketplace,Debit Card
+447,172,12-02-2025,Website,Credit Card
+448,300,17-01-2025,Retail,Credit Card
+449,551,28-05-2025,Mobile App,Debit Card
+450,580,11-09-2025,Website,PayPal
+451,117,18-05-2025,Retail,PayPal
+452,43,14-08-2025,Mobile App,Debit Card
+453,105,01-12-2025,Mobile App,Debit Card
+454,34,19-08-2025,Retail,Debit Card
+455,90,13-08-2025,Website,Credit Card
+456,215,29-10-2025,Retail,PayPal
+457,439,26-03-2025,Mobile App,Credit Card
+458,212,31-01-2025,Retail,PayPal
+459,288,02-11-2025,Mobile App,Debit Card
+460,300,29-05-2025,Retail,PayPal
+461,98,11-03-2025,Marketplace,Credit Card
+462,284,02-12-2025,Mobile App,PayPal
+463,136,08-05-2025,Mobile App,PayPal
+464,330,07-05-2025,Marketplace,Debit Card
+465,146,23-10-2025,Retail,PayPal
+466,425,12-07-2025,Marketplace,Credit Card
+467,96,26-07-2025,Retail,PayPal
+468,378,21-08-2025,Marketplace,Debit Card
+469,596,02-01-2025,Website,PayPal
+470,470,22-11-2025,Retail,Credit Card
+471,548,23-07-2025,Mobile App,Debit Card
+472,217,11-09-2025,Retail,Debit Card
+473,291,22-06-2025,Mobile App,PayPal
+474,497,25-06-2025,Website,Credit Card
+475,102,17-11-2025,Marketplace,Credit Card
+476,128,22-03-2025,Marketplace,Debit Card
+477,1,08-08-2025,Mobile App,PayPal
+478,136,29-11-2025,Retail,Credit Card
+479,281,17-02-2025,Retail,Debit Card
+480,85,10-07-2025,Mobile App,Credit Card
+481,406,17-11-2025,Retail,PayPal
+482,240,08-08-2025,Website,PayPal
+483,98,01-01-2025,Mobile App,Debit Card
+484,80,09-03-2025,Mobile App,PayPal
+485,456,05-01-2025,Website,PayPal
+486,352,03-03-2025,Marketplace,PayPal
+487,136,02-09-2025,Website,Credit Card
+488,393,15-02-2025,Website,Credit Card
+489,321,08-07-2025,Retail,Credit Card
+490,392,10-03-2025,Mobile App,Credit Card
+491,544,16-10-2025,Website,PayPal
+492,169,14-08-2025,Retail,PayPal
+493,219,18-11-2025,Mobile App,Debit Card
+494,454,22-04-2025,Website,Credit Card
+495,144,05-03-2025,Marketplace,Debit Card
+496,440,11-06-2025,Mobile App,Credit Card
+497,284,27-11-2025,Website,Credit Card
+498,567,04-11-2025,Retail,PayPal
+499,28,04-12-2025,Retail,Credit Card
+500,531,07-11-2025,Mobile App,PayPal
+501,402,01-06-2025,Website,Credit Card
+502,507,17-07-2025,Website,Credit Card
+503,512,23-11-2025,Website,PayPal
+504,13,04-07-2025,Retail,Credit Card
+505,397,19-10-2025,Marketplace,Debit Card
+506,560,16-12-2025,Mobile App,Debit Card
+507,75,09-01-2025,Website,Credit Card
+508,269,21-04-2025,Website,Credit Card
+509,408,17-09-2025,Retail,PayPal
+510,514,01-08-2025,Marketplace,PayPal
+511,412,12-02-2025,Mobile App,Debit Card
+512,86,08-06-2025,Website,PayPal
+513,209,21-03-2025,Retail,Debit Card
+514,68,08-06-2025,Marketplace,PayPal
+515,245,30-01-2025,Mobile App,Credit Card
+516,445,01-03-2025,Marketplace,PayPal
+517,57,08-06-2025,Mobile App,Credit Card
+518,13,29-12-2025,Mobile App,PayPal
+519,12,25-03-2025,Marketplace,Debit Card
+520,536,22-09-2025,Retail,Credit Card
+521,381,06-03-2025,Retail,PayPal
+522,121,16-01-2025,Retail,Debit Card
+523,279,26-09-2025,Website,Debit Card
+524,591,18-11-2025,Website,Debit Card
+525,467,19-09-2025,Retail,Credit Card
+526,512,18-10-2025,Mobile App,Debit Card
+527,162,11-05-2025,Website,PayPal
+528,119,27-04-2025,Website,Credit Card
+529,13,06-05-2025,Website,Debit Card
+530,373,16-07-2025,Mobile App,Credit Card
+531,37,11-10-2025,Marketplace,Credit Card
+532,330,08-05-2025,Marketplace,PayPal
+533,328,19-05-2025,Website,PayPal
+534,382,03-03-2025,Website,Credit Card
+535,229,22-09-2025,Website,Debit Card
+536,71,27-08-2025,Retail,Debit Card
+537,336,14-02-2025,Marketplace,Credit Card
+538,378,13-04-2025,Retail,PayPal
+539,312,15-11-2025,Mobile App,Debit Card
+540,378,30-10-2025,Marketplace,Credit Card
+541,560,06-05-2025,Mobile App,Credit Card
+542,420,13-01-2025,Mobile App,PayPal
+543,355,22-11-2025,Website,Debit Card
+544,2,03-12-2025,Marketplace,PayPal
+545,315,23-02-2025,Mobile App,PayPal
+546,244,03-08-2025,Marketplace,Credit Card
+547,146,31-12-2025,Retail,Credit Card
+548,45,29-04-2025,Marketplace,PayPal
+549,382,23-08-2025,Website,PayPal
+550,98,16-09-2025,Mobile App,PayPal
+551,404,08-02-2025,Website,Debit Card
+552,134,02-05-2025,Retail,Debit Card
+553,323,21-07-2025,Retail,Debit Card
+554,464,20-05-2025,Mobile App,Credit Card
+555,208,11-03-2025,Website,Credit Card
+556,109,26-03-2025,Marketplace,Debit Card
+557,322,28-07-2025,Website,PayPal
+558,367,17-04-2025,Marketplace,Debit Card
+559,475,16-05-2025,Website,Credit Card
+560,162,18-12-2025,Retail,PayPal
+561,42,21-04-2025,Retail,Credit Card
+562,94,31-12-2025,Mobile App,Debit Card
+563,406,20-09-2025,Website,PayPal
+564,307,14-05-2025,Mobile App,Credit Card
+565,415,20-08-2025,Mobile App,Credit Card
+566,474,22-02-2025,Mobile App,Credit Card
+567,13,01-02-2025,Mobile App,Credit Card
+568,203,25-07-2025,Retail,PayPal
+569,87,26-10-2025,Retail,Credit Card
+570,23,03-02-2025,Mobile App,PayPal
+571,455,07-03-2025,Website,Debit Card
+572,126,22-01-2025,Marketplace,Credit Card
+573,173,21-10-2025,Marketplace,PayPal
+574,405,12-09-2025,Website,Debit Card
+575,437,30-03-2025,Retail,Credit Card
+576,192,21-05-2025,Retail,Debit Card
+577,153,18-01-2025,Mobile App,PayPal
+578,303,13-09-2025,Marketplace,PayPal
+579,491,01-02-2025,Website,Debit Card
+580,393,12-03-2025,Marketplace,Credit Card
+581,539,08-05-2025,Website,Debit Card
+582,368,03-09-2025,Marketplace,Debit Card
+583,580,15-09-2025,Retail,Debit Card
+584,277,03-04-2025,Website,Debit Card
+585,225,16-01-2025,Retail,Credit Card
+586,484,29-09-2025,Retail,PayPal
+587,239,23-03-2025,Website,Credit Card
+588,247,17-05-2025,Website,Credit Card
+589,590,18-07-2025,Retail,Credit Card
+590,181,02-05-2025,Retail,PayPal
+591,368,30-10-2025,Website,PayPal
+592,361,18-10-2025,Mobile App,PayPal
+593,193,10-09-2025,Retail,Credit Card
+594,503,20-01-2025,Website,Credit Card
+595,239,05-11-2025,Mobile App,Credit Card
+596,540,02-09-2025,Website,Debit Card
+597,207,08-03-2025,Retail,PayPal
+598,182,15-06-2025,Website,Credit Card
+599,152,28-10-2025,Mobile App,Credit Card
+600,539,06-07-2025,Website,Debit Card
+601,406,28-10-2025,Website,Debit Card
+602,310,15-06-2025,Mobile App,Credit Card
+603,448,24-11-2025,Marketplace,PayPal
+604,325,31-03-2025,Retail,Credit Card
+605,180,13-07-2025,Retail,PayPal
+606,302,07-03-2025,Mobile App,PayPal
+607,2,26-12-2025,Marketplace,PayPal
+608,34,04-04-2025,Retail,PayPal
+609,227,24-11-2025,Website,Debit Card
+610,145,19-06-2025,Website,Credit Card
+611,356,13-06-2025,Mobile App,PayPal
+612,91,29-12-2025,Retail,Debit Card
+613,12,16-05-2025,Mobile App,Credit Card
+614,70,29-06-2025,Retail,Credit Card
+615,2,25-01-2025,Marketplace,Debit Card
+616,430,27-03-2025,Marketplace,Debit Card
+617,388,29-06-2025,Marketplace,Credit Card
+618,491,23-10-2025,Mobile App,Credit Card
+619,463,07-02-2025,Website,Debit Card
+620,21,13-06-2025,Retail,Credit Card
+621,76,25-06-2025,Mobile App,Debit Card
+622,165,08-02-2025,Website,Debit Card
+623,495,27-12-2025,Website,Debit Card
+624,169,07-11-2025,Marketplace,Credit Card
+625,55,21-02-2025,Retail,Credit Card
+626,195,29-07-2025,Retail,PayPal
+627,289,02-06-2025,Mobile App,Credit Card
+628,51,21-07-2025,Marketplace,Credit Card
+629,56,04-07-2025,Website,Debit Card
+630,90,31-05-2025,Marketplace,Credit Card
+631,100,14-01-2025,Mobile App,Credit Card
+632,299,11-02-2025,Marketplace,Credit Card
+633,316,23-07-2025,Marketplace,Debit Card
+634,272,16-02-2025,Marketplace,Credit Card
+635,380,15-07-2025,Retail,Credit Card
+636,457,23-01-2025,Retail,Debit Card
+637,477,15-05-2025,Mobile App,Debit Card
+638,578,01-02-2025,Mobile App,PayPal
+639,100,13-02-2025,Retail,PayPal
+640,424,29-10-2025,Mobile App,PayPal
+641,63,18-07-2025,Marketplace,PayPal
+642,487,21-10-2025,Mobile App,Debit Card
+643,307,10-02-2025,Marketplace,PayPal
+644,36,15-09-2025,Mobile App,Credit Card
+645,460,30-03-2025,Mobile App,Credit Card
+646,198,06-03-2025,Website,Debit Card
+647,81,16-12-2025,Marketplace,Credit Card
+648,152,01-11-2025,Retail,Debit Card
+649,69,14-02-2025,Marketplace,PayPal
+650,407,10-10-2025,Retail,Debit Card
+651,533,23-08-2025,Website,PayPal
+652,536,03-08-2025,Website,Debit Card
+653,154,17-03-2025,Website,Credit Card
+654,577,21-02-2025,Retail,PayPal
+655,353,30-07-2025,Retail,Debit Card
+656,498,20-10-2025,Marketplace,Credit Card
+657,177,22-05-2025,Marketplace,Credit Card
+658,412,20-01-2025,Marketplace,Debit Card
+659,244,26-01-2025,Marketplace,Debit Card
+660,382,11-01-2025,Retail,Debit Card
+661,319,24-05-2025,Marketplace,PayPal
+662,101,27-04-2025,Mobile App,Debit Card
+663,454,14-06-2025,Retail,PayPal
+664,427,06-11-2025,Website,Credit Card
+665,453,19-04-2025,Marketplace,PayPal
+666,497,22-09-2025,Retail,Credit Card
+667,528,23-03-2025,Website,Debit Card
+668,519,26-07-2025,Mobile App,PayPal
+669,583,15-01-2025,Mobile App,Credit Card
+670,206,30-01-2025,Mobile App,Credit Card
+671,468,26-01-2025,Retail,PayPal
+672,204,21-05-2025,Retail,Debit Card
+673,518,23-07-2025,Website,PayPal
+674,32,04-05-2025,Retail,Debit Card
+675,457,01-04-2025,Marketplace,PayPal
+676,565,29-06-2025,Retail,Credit Card
+677,265,19-12-2025,Website,Debit Card
+678,29,17-07-2025,Website,Credit Card
+679,586,20-04-2025,Mobile App,PayPal
+680,231,13-12-2025,Mobile App,Debit Card
+681,420,20-09-2025,Website,PayPal
+682,10,31-08-2025,Mobile App,PayPal
+683,178,04-11-2025,Website,Credit Card
+684,259,08-11-2025,Retail,PayPal
+685,282,05-08-2025,Marketplace,Debit Card
+686,471,10-05-2025,Mobile App,Debit Card
+687,310,13-12-2025,Marketplace,PayPal
+688,105,04-01-2025,Retail,PayPal
+689,290,02-06-2025,Website,Debit Card
+690,66,22-06-2025,Retail,PayPal
+691,333,22-05-2025,Retail,PayPal
+692,306,07-04-2025,Mobile App,PayPal
+693,247,30-01-2025,Marketplace,PayPal
+694,328,15-12-2025,Mobile App,PayPal
+695,27,02-12-2025,Marketplace,Debit Card
+696,266,03-08-2025,Marketplace,Debit Card
+697,37,26-10-2025,Mobile App,Debit Card
+698,228,18-12-2025,Marketplace,PayPal
+699,368,17-09-2025,Retail,Credit Card
+700,572,03-04-2025,Retail,Credit Card
+701,483,07-03-2025,Retail,PayPal
+702,573,04-04-2025,Retail,PayPal
+703,92,24-04-2025,Retail,Credit Card
+704,315,04-08-2025,Retail,Debit Card
+705,267,27-10-2025,Retail,Debit Card
+706,121,29-08-2025,Website,PayPal
+707,598,25-10-2025,Website,Debit Card
+708,200,14-09-2025,Website,PayPal
+709,391,29-09-2025,Retail,Debit Card
+710,56,19-03-2025,Mobile App,Credit Card
+711,351,29-07-2025,Marketplace,Credit Card
+712,324,03-04-2025,Website,Debit Card
+713,341,20-11-2025,Mobile App,Debit Card
+714,60,03-01-2025,Marketplace,Debit Card
+715,215,28-03-2025,Mobile App,Debit Card
+716,91,08-03-2025,Marketplace,PayPal
+717,440,26-07-2025,Marketplace,Debit Card
+718,393,03-01-2025,Website,PayPal
+719,205,11-07-2025,Website,Debit Card
+720,544,08-04-2025,Website,PayPal
+721,5,17-11-2025,Mobile App,Credit Card
+722,353,09-06-2025,Mobile App,Credit Card
+723,393,15-09-2025,Retail,Credit Card
+724,67,24-01-2025,Retail,Debit Card
+725,467,24-09-2025,Retail,Debit Card
+726,138,25-06-2025,Marketplace,Debit Card
+727,193,26-03-2025,Marketplace,Credit Card
+728,234,25-04-2025,Mobile App,Credit Card
+729,23,29-10-2025,Mobile App,Credit Card
+730,376,31-12-2025,Website,Debit Card
+731,262,01-10-2025,Website,PayPal
+732,50,05-12-2025,Website,PayPal
+733,21,25-01-2025,Website,Debit Card
+734,455,14-07-2025,Website,PayPal
+735,259,31-08-2025,Mobile App,Credit Card
+736,10,04-06-2025,Marketplace,PayPal
+737,104,06-12-2025,Retail,PayPal
+738,141,03-08-2025,Website,PayPal
+739,121,25-05-2025,Website,Credit Card
+740,510,12-04-2025,Mobile App,Debit Card
+741,536,14-04-2025,Retail,PayPal
+742,420,01-06-2025,Mobile App,Credit Card
+743,562,12-09-2025,Mobile App,PayPal
+744,493,19-06-2025,Mobile App,Credit Card
+745,14,10-12-2025,Website,Credit Card
+746,588,09-12-2025,Marketplace,Credit Card
+747,93,19-09-2025,Website,PayPal
+748,104,12-05-2025,Mobile App,Debit Card
+749,304,16-05-2025,Marketplace,Credit Card
+750,103,31-03-2025,Website,Debit Card
+751,369,13-12-2025,Retail,Debit Card
+752,119,18-02-2025,Website,Credit Card
+753,142,06-12-2025,Mobile App,Debit Card
+754,367,13-08-2025,Retail,PayPal
+755,96,10-07-2025,Retail,Credit Card
+756,117,25-07-2025,Marketplace,Debit Card
+757,279,17-07-2025,Marketplace,Debit Card
+758,171,27-02-2025,Mobile App,PayPal
+759,61,23-03-2025,Website,Debit Card
+760,495,19-10-2025,Marketplace,Credit Card
+761,389,03-07-2025,Website,PayPal
+762,134,05-09-2025,Marketplace,Credit Card
+763,422,14-08-2025,Website,Credit Card
+764,268,02-12-2025,Retail,Credit Card
+765,538,23-10-2025,Mobile App,PayPal
+766,347,23-09-2025,Website,Debit Card
+767,255,04-09-2025,Retail,PayPal
+768,395,18-03-2025,Website,Credit Card
+769,161,16-09-2025,Marketplace,Debit Card
+770,170,08-02-2025,Marketplace,Debit Card
+771,247,19-06-2025,Retail,Credit Card
+772,520,25-04-2025,Marketplace,Debit Card
+773,241,10-02-2025,Marketplace,Debit Card
+774,587,18-08-2025,Website,Debit Card
+775,458,11-06-2025,Website,Debit Card
+776,19,22-02-2025,Marketplace,Debit Card
+777,37,13-10-2025,Website,Credit Card
+778,312,18-09-2025,Mobile App,PayPal
+779,468,24-06-2025,Retail,Credit Card
+780,229,21-08-2025,Retail,PayPal
+781,485,03-12-2025,Retail,PayPal
+782,464,28-02-2025,Website,PayPal
+783,228,02-01-2025,Retail,Debit Card
+784,299,08-10-2025,Retail,PayPal
+785,109,24-01-2025,Mobile App,Debit Card
+786,144,29-07-2025,Website,Debit Card
+787,201,07-04-2025,Website,Debit Card
+788,221,23-08-2025,Mobile App,PayPal
+789,347,25-02-2025,Marketplace,Credit Card
+790,127,19-08-2025,Marketplace,PayPal
+791,517,10-03-2025,Marketplace,Credit Card
+792,544,25-01-2025,Marketplace,PayPal
+793,495,18-09-2025,Mobile App,PayPal
+794,593,30-03-2025,Mobile App,Credit Card
+795,397,03-12-2025,Retail,PayPal
+796,394,03-08-2025,Mobile App,Debit Card
+797,408,25-06-2025,Retail,Debit Card
+798,137,12-03-2025,Marketplace,PayPal
+799,525,03-06-2025,Retail,PayPal
+800,567,20-11-2025,Mobile App,Credit Card
+801,215,16-11-2025,Retail,PayPal
+802,354,11-12-2025,Mobile App,PayPal
+803,183,15-09-2025,Retail,PayPal
+804,119,30-06-2025,Marketplace,PayPal
+805,585,08-12-2025,Marketplace,PayPal
+806,547,27-05-2025,Marketplace,Credit Card
+807,536,24-02-2025,Website,Debit Card
+808,149,28-01-2025,Website,Credit Card
+809,274,24-03-2025,Retail,PayPal
+810,257,16-03-2025,Website,PayPal
+811,303,15-04-2025,Website,Debit Card
+812,464,22-02-2025,Mobile App,PayPal
+813,575,19-07-2025,Mobile App,PayPal
+814,295,21-12-2025,Website,Debit Card
+815,397,02-08-2025,Retail,PayPal
+816,56,07-01-2025,Retail,Credit Card
+817,454,26-04-2025,Retail,PayPal
+818,560,05-11-2025,Mobile App,PayPal
+819,199,31-05-2025,Marketplace,Credit Card
+820,77,06-04-2025,Mobile App,PayPal
+821,527,03-03-2025,Marketplace,Credit Card
+822,439,23-05-2025,Retail,Credit Card
+823,165,27-10-2025,Retail,Credit Card
+824,339,27-08-2025,Mobile App,Credit Card
+825,158,15-06-2025,Website,PayPal
+826,309,09-09-2025,Retail,Credit Card
+827,326,27-09-2025,Mobile App,Credit Card
+828,534,04-02-2025,Mobile App,Debit Card
+829,557,02-10-2025,Marketplace,Credit Card
+830,358,24-04-2025,Mobile App,PayPal
+831,340,19-06-2025,Retail,Debit Card
+832,224,13-11-2025,Marketplace,PayPal
+833,10,28-02-2025,Retail,Debit Card
+834,247,25-11-2025,Mobile App,Credit Card
+835,329,15-07-2025,Website,Debit Card
+836,263,04-10-2025,Retail,Credit Card
+837,530,11-07-2025,Marketplace,Debit Card
+838,45,01-06-2025,Mobile App,Debit Card
+839,527,12-02-2025,Website,Credit Card
+840,551,01-10-2025,Website,PayPal
+841,68,18-04-2025,Mobile App,PayPal
+842,435,23-02-2025,Mobile App,PayPal
+843,446,28-11-2025,Website,PayPal
+844,158,13-01-2025,Marketplace,PayPal
+845,340,20-01-2025,Website,Credit Card
+846,56,02-04-2025,Retail,PayPal
+847,73,22-10-2025,Mobile App,Debit Card
+848,418,18-07-2025,Marketplace,PayPal
+849,415,10-08-2025,Retail,Credit Card
+850,399,11-12-2025,Website,PayPal
+851,7,25-11-2025,Website,PayPal
+852,600,24-01-2025,Website,Debit Card
+853,515,24-02-2025,Retail,PayPal
+854,309,07-11-2025,Website,Debit Card
+855,449,15-07-2025,Marketplace,PayPal
+856,32,31-08-2025,Mobile App,PayPal
+857,226,11-03-2025,Marketplace,PayPal
+858,303,21-11-2025,Mobile App,Debit Card
+859,383,06-01-2025,Mobile App,Credit Card
+860,43,03-01-2025,Marketplace,PayPal
+861,561,13-02-2025,Retail,Credit Card
+862,353,19-04-2025,Marketplace,PayPal
+863,525,14-03-2025,Mobile App,Credit Card
+864,227,12-11-2025,Retail,Credit Card
+865,118,03-04-2025,Website,PayPal
+866,473,27-11-2025,Website,Debit Card
+867,69,09-05-2025,Website,Credit Card
+868,595,07-09-2025,Retail,Debit Card
+869,132,10-12-2025,Mobile App,Credit Card
+870,292,14-11-2025,Website,Credit Card
+871,326,06-09-2025,Marketplace,Debit Card
+872,314,22-12-2025,Mobile App,PayPal
+873,581,06-07-2025,Retail,Debit Card
+874,173,03-01-2025,Retail,Credit Card
+875,227,31-12-2025,Marketplace,Debit Card
+876,369,10-03-2025,Retail,Debit Card
+877,474,17-08-2025,Retail,Debit Card
+878,499,10-10-2025,Website,Credit Card
+879,84,24-05-2025,Mobile App,PayPal
+880,202,15-05-2025,Website,PayPal
+881,78,10-01-2025,Website,PayPal
+882,593,27-07-2025,Mobile App,Credit Card
+883,565,14-05-2025,Marketplace,PayPal
+884,153,07-07-2025,Marketplace,Credit Card
+885,298,10-03-2025,Marketplace,PayPal
+886,523,16-02-2025,Marketplace,Debit Card
+887,515,06-01-2025,Mobile App,PayPal
+888,170,21-09-2025,Mobile App,Debit Card
+889,164,02-04-2025,Mobile App,PayPal
+890,496,03-07-2025,Website,Credit Card
+891,500,29-04-2025,Website,Debit Card
+892,379,30-04-2025,Website,PayPal
+893,212,23-09-2025,Retail,Debit Card
+894,481,21-08-2025,Website,Credit Card
+895,332,22-02-2025,Retail,PayPal
+896,270,24-10-2025,Mobile App,Debit Card
+897,388,07-07-2025,Website,PayPal
+898,258,12-07-2025,Mobile App,PayPal
+899,416,30-06-2025,Retail,Debit Card
+900,494,06-11-2025,Website,PayPal
+901,143,14-08-2025,Mobile App,Credit Card
+902,79,21-09-2025,Retail,Credit Card
+903,154,06-04-2025,Mobile App,Debit Card
+904,122,05-12-2025,Mobile App,Debit Card
+905,339,28-02-2025,Marketplace,PayPal
+906,491,03-09-2025,Mobile App,PayPal
+907,166,28-11-2025,Marketplace,Credit Card
+908,250,23-01-2025,Mobile App,PayPal
+909,165,10-03-2025,Website,PayPal
+910,151,29-01-2025,Mobile App,Debit Card
+911,185,22-09-2025,Marketplace,PayPal
+912,578,23-11-2025,Website,PayPal
+913,291,13-02-2025,Mobile App,Debit Card
+914,483,04-09-2025,Mobile App,Credit Card
+915,421,04-11-2025,Mobile App,PayPal
+916,187,16-11-2025,Retail,Credit Card
+917,351,21-08-2025,Website,Credit Card
+918,388,17-07-2025,Mobile App,Credit Card
+919,17,14-04-2025,Marketplace,Credit Card
+920,99,01-04-2025,Marketplace,PayPal
+921,40,30-09-2025,Website,Credit Card
+922,494,04-12-2025,Mobile App,PayPal
+923,553,01-01-2025,Marketplace,PayPal
+924,431,09-07-2025,Website,PayPal
+925,543,08-08-2025,Mobile App,Debit Card
+926,391,29-06-2025,Website,Debit Card
+927,138,11-05-2025,Marketplace,Credit Card
+928,86,26-05-2025,Marketplace,Debit Card
+929,194,03-01-2025,Website,PayPal
+930,536,02-03-2025,Website,Debit Card
+931,211,19-12-2025,Retail,Debit Card
+932,371,24-02-2025,Mobile App,Debit Card
+933,600,10-05-2025,Retail,PayPal
+934,434,17-10-2025,Retail,PayPal
+935,283,15-12-2025,Marketplace,Credit Card
+936,424,10-10-2025,Marketplace,Credit Card
+937,380,14-10-2025,Marketplace,Debit Card
+938,315,23-10-2025,Retail,PayPal
+939,408,12-03-2025,Website,PayPal
+940,236,17-08-2025,Mobile App,Credit Card
+941,220,18-09-2025,Marketplace,Debit Card
+942,564,11-11-2025,Website,Credit Card
+943,399,22-11-2025,Website,Credit Card
+944,149,30-08-2025,Marketplace,Credit Card
+945,66,15-05-2025,Mobile App,Debit Card
+946,82,08-11-2025,Website,PayPal
+947,394,25-07-2025,Retail,PayPal
+948,59,31-03-2025,Marketplace,Debit Card
+949,11,14-04-2025,Retail,Credit Card
+950,35,03-11-2025,Mobile App,PayPal
+951,174,12-12-2025,Website,Debit Card
+952,245,02-12-2025,Website,Credit Card
+953,89,22-05-2025,Marketplace,Debit Card
+954,405,27-07-2025,Mobile App,PayPal
+955,16,27-12-2025,Website,Credit Card
+956,563,26-05-2025,Retail,Debit Card
+957,284,26-04-2025,Mobile App,Debit Card
+958,414,22-10-2025,Website,Debit Card
+959,180,28-07-2025,Website,PayPal
+960,75,15-09-2025,Retail,Debit Card
+961,120,20-09-2025,Retail,PayPal
+962,589,09-05-2025,Marketplace,Debit Card
+963,577,05-09-2025,Mobile App,Debit Card
+964,470,15-12-2025,Marketplace,PayPal
+965,29,04-09-2025,Website,Debit Card
+966,70,15-07-2025,Mobile App,PayPal
+967,236,11-06-2025,Marketplace,Debit Card
+968,529,02-10-2025,Website,PayPal
+969,270,08-05-2025,Retail,Credit Card
+970,409,11-12-2025,Retail,Credit Card
+971,568,02-04-2025,Marketplace,Debit Card
+972,363,22-04-2025,Retail,Credit Card
+973,195,13-09-2025,Mobile App,Credit Card
+974,248,16-05-2025,Mobile App,Credit Card
+975,208,08-05-2025,Retail,Credit Card
+976,110,03-03-2025,Website,PayPal
+977,505,11-11-2025,Website,PayPal
+978,44,04-09-2025,Retail,PayPal
+979,323,10-09-2025,Retail,Debit Card
+980,188,19-09-2025,Retail,Debit Card
+981,228,23-10-2025,Mobile App,Credit Card
+982,539,05-08-2025,Marketplace,PayPal
+983,34,15-09-2025,Retail,Debit Card
+984,179,23-08-2025,Website,PayPal
+985,531,24-08-2025,Retail,PayPal
+986,9,07-01-2025,Mobile App,Debit Card
+987,595,21-02-2025,Retail,Debit Card
+988,266,06-04-2025,Retail,Credit Card
+989,276,30-08-2025,Retail,Debit Card
+990,189,13-09-2025,Marketplace,Credit Card
+991,430,25-12-2025,Retail,Debit Card
+992,411,24-05-2025,Marketplace,Credit Card
+993,586,09-03-2025,Mobile App,Credit Card
+994,277,01-05-2025,Marketplace,Debit Card
+995,201,16-03-2025,Mobile App,Debit Card
+996,10,01-04-2025,Marketplace,Debit Card
+997,138,19-11-2025,Retail,Debit Card
+998,308,09-05-2025,Website,Debit Card
+999,102,20-12-2025,Mobile App,Credit Card
+1000,221,11-05-2025,Marketplace,PayPal
+1001,99,19-08-2025,Retail,Debit Card
+1002,370,04-07-2025,Retail,Debit Card
+1003,21,30-07-2025,Website,Debit Card
+1004,204,23-10-2025,Mobile App,Debit Card
+1005,364,16-06-2025,Marketplace,PayPal
+1006,458,10-02-2025,Marketplace,PayPal
+1007,294,26-08-2025,Mobile App,Credit Card
+1008,346,04-08-2025,Marketplace,Credit Card
+1009,82,24-03-2025,Retail,Credit Card
+1010,322,12-06-2025,Retail,PayPal
+1011,274,06-11-2025,Marketplace,Debit Card
+1012,456,05-07-2025,Marketplace,Debit Card
+1013,172,05-04-2025,Website,Credit Card
+1014,241,05-12-2025,Retail,PayPal
+1015,82,18-04-2025,Mobile App,Debit Card
+1016,106,18-02-2025,Website,Debit Card
+1017,562,28-01-2025,Website,Debit Card
+1018,537,12-02-2025,Website,Debit Card
+1019,160,13-02-2025,Marketplace,Debit Card
+1020,235,07-05-2025,Retail,Debit Card
+1021,130,09-03-2025,Mobile App,Credit Card
+1022,36,06-12-2025,Retail,Debit Card
+1023,488,28-08-2025,Retail,PayPal
+1024,456,11-03-2025,Mobile App,PayPal
+1025,468,20-11-2025,Marketplace,PayPal
+1026,547,08-06-2025,Retail,Debit Card
+1027,553,27-04-2025,Website,Debit Card
+1028,316,07-07-2025,Marketplace,Debit Card
+1029,160,05-06-2025,Website,Credit Card
+1030,536,11-03-2025,Retail,Debit Card
+1031,481,01-10-2025,Website,PayPal
+1032,504,02-09-2025,Retail,Credit Card
+1033,441,30-05-2025,Mobile App,Credit Card
+1034,562,11-07-2025,Mobile App,Debit Card
+1035,575,12-08-2025,Marketplace,Credit Card
+1036,168,27-11-2025,Marketplace,Debit Card
+1037,226,15-05-2025,Website,Debit Card
+1038,246,22-09-2025,Retail,Debit Card
+1039,545,18-05-2025,Marketplace,Credit Card
+1040,71,04-04-2025,Mobile App,Debit Card
+1041,114,23-11-2025,Marketplace,PayPal
+1042,464,20-05-2025,Marketplace,Credit Card
+1043,329,10-01-2025,Mobile App,Credit Card
+1044,548,12-01-2025,Mobile App,Credit Card
+1045,289,18-05-2025,Mobile App,PayPal
+1046,449,05-01-2025,Mobile App,Credit Card
+1047,155,08-01-2025,Marketplace,Credit Card
+1048,351,04-08-2025,Retail,Debit Card
+1049,381,26-08-2025,Website,Debit Card
+1050,83,16-03-2025,Website,Debit Card
+1051,402,06-02-2025,Marketplace,Credit Card
+1052,197,09-05-2025,Marketplace,Credit Card
+1053,125,01-01-2026,Mobile App,Debit Card
+1054,454,07-05-2025,Website,Credit Card
+1055,472,18-02-2025,Mobile App,Debit Card
+1056,399,15-12-2025,Retail,Debit Card
+1057,163,19-11-2025,Website,PayPal
+1058,563,24-09-2025,Website,Debit Card
+1059,493,23-11-2025,Retail,Credit Card
+1060,370,27-01-2025,Mobile App,Credit Card
+1061,242,21-11-2025,Marketplace,Debit Card
+1062,16,27-03-2025,Retail,PayPal
+1063,123,22-07-2025,Mobile App,Credit Card
+1064,44,25-10-2025,Marketplace,PayPal
+1065,159,10-07-2025,Website,Credit Card
+1066,162,13-09-2025,Website,PayPal
+1067,347,17-11-2025,Website,Credit Card
+1068,365,27-11-2025,Mobile App,PayPal
+1069,550,24-02-2025,Mobile App,Debit Card
+1070,239,12-06-2025,Retail,Debit Card
+1071,198,11-01-2025,Marketplace,Debit Card
+1072,138,09-05-2025,Website,Debit Card
+1073,449,14-10-2025,Retail,PayPal
+1074,502,08-04-2025,Mobile App,PayPal
+1075,357,15-06-2025,Marketplace,Debit Card
+1076,568,24-03-2025,Website,PayPal
+1077,159,19-08-2025,Retail,Debit Card
+1078,555,07-07-2025,Marketplace,Credit Card
+1079,519,14-07-2025,Mobile App,Credit Card
+1080,373,14-11-2025,Mobile App,Debit Card
+1081,65,04-12-2025,Marketplace,Credit Card
+1082,537,16-12-2025,Marketplace,PayPal
+1083,158,10-11-2025,Retail,Debit Card
+1084,420,25-11-2025,Retail,Credit Card
+1085,99,25-09-2025,Website,Credit Card
+1086,133,02-04-2025,Website,Credit Card
+1087,110,06-09-2025,Mobile App,Credit Card
+1088,33,20-10-2025,Marketplace,PayPal
+1089,502,27-09-2025,Retail,Credit Card
+1090,376,24-04-2025,Website,Credit Card
+1091,214,02-12-2025,Marketplace,Credit Card
+1092,480,24-11-2025,Website,Debit Card
+1093,572,01-08-2025,Retail,PayPal
+1094,60,12-11-2025,Retail,PayPal
+1095,42,06-02-2025,Retail,Credit Card
+1096,222,23-09-2025,Website,Credit Card
+1097,237,30-09-2025,Marketplace,Credit Card
+1098,198,27-09-2025,Mobile App,PayPal
+1099,184,13-10-2025,Marketplace,PayPal
+1100,109,23-11-2025,Retail,PayPal
+1101,470,26-12-2025,Marketplace,Credit Card
+1102,171,03-04-2025,Marketplace,PayPal
+1103,346,03-12-2025,Mobile App,PayPal
+1104,454,30-06-2025,Retail,PayPal
+1105,333,10-07-2025,Marketplace,PayPal
+1106,441,15-06-2025,Mobile App,PayPal
+1107,559,20-04-2025,Marketplace,PayPal
+1108,261,04-07-2025,Marketplace,Debit Card
+1109,407,01-01-2025,Website,Debit Card
+1110,17,23-09-2025,Mobile App,Debit Card
+1111,7,03-06-2025,Mobile App,Credit Card
+1112,323,12-01-2025,Retail,PayPal
+1113,524,12-10-2025,Mobile App,Credit Card
+1114,39,24-08-2025,Retail,Credit Card
+1115,142,16-05-2025,Retail,PayPal
+1116,256,30-04-2025,Retail,Debit Card
+1117,95,20-10-2025,Marketplace,PayPal
+1118,223,09-02-2025,Retail,Debit Card
+1119,178,07-09-2025,Website,PayPal
+1120,308,20-01-2025,Marketplace,Credit Card
+1121,58,21-06-2025,Retail,Debit Card
+1122,427,03-03-2025,Mobile App,PayPal
+1123,12,21-11-2025,Marketplace,Credit Card
+1124,313,26-09-2025,Website,Debit Card
+1125,553,17-10-2025,Mobile App,Debit Card
+1126,515,24-12-2025,Mobile App,Credit Card
+1127,52,11-12-2025,Marketplace,Debit Card
+1128,590,16-09-2025,Website,Credit Card
+1129,443,29-05-2025,Marketplace,Credit Card
+1130,136,22-06-2025,Website,Debit Card
+1131,586,26-01-2025,Marketplace,Debit Card
+1132,88,24-07-2025,Marketplace,PayPal
+1133,134,11-03-2025,Marketplace,PayPal
+1134,203,07-09-2025,Marketplace,PayPal
+1135,586,11-04-2025,Mobile App,Credit Card
+1136,74,17-05-2025,Marketplace,Debit Card
+1137,590,15-02-2025,Website,PayPal
+1138,424,05-08-2025,Retail,Debit Card
+1139,196,14-06-2025,Retail,PayPal
+1140,25,06-06-2025,Mobile App,Debit Card
+1141,453,16-11-2025,Mobile App,Debit Card
+1142,46,30-04-2025,Mobile App,PayPal
+1143,383,21-03-2025,Website,Credit Card
+1144,56,05-05-2025,Mobile App,Debit Card
+1145,15,25-06-2025,Website,Debit Card
+1146,461,30-08-2025,Website,Debit Card
+1147,215,03-10-2025,Mobile App,Credit Card
+1148,560,25-09-2025,Retail,PayPal
+1149,495,15-11-2025,Mobile App,PayPal
+1150,19,12-07-2025,Website,Debit Card
+1151,175,31-01-2025,Retail,Credit Card
+1152,278,28-01-2025,Marketplace,PayPal
+1153,9,04-02-2025,Marketplace,PayPal
+1154,278,06-12-2025,Retail,Credit Card
+1155,20,30-05-2025,Marketplace,Credit Card
+1156,390,18-09-2025,Website,Debit Card
+1157,497,02-11-2025,Website,Credit Card
+1158,204,14-09-2025,Marketplace,PayPal
+1159,23,21-01-2025,Mobile App,PayPal
+1160,313,20-06-2025,Marketplace,Debit Card
+1161,161,10-01-2025,Retail,PayPal
+1162,361,01-07-2025,Retail,Credit Card
+1163,514,22-05-2025,Website,PayPal
+1164,264,18-07-2025,Website,PayPal
+1165,287,26-04-2025,Mobile App,Debit Card
+1166,403,03-12-2025,Mobile App,Credit Card
+1167,392,24-09-2025,Mobile App,Debit Card
+1168,247,21-10-2025,Mobile App,Debit Card
+1169,320,06-11-2025,Retail,Debit Card
+1170,556,09-03-2025,Mobile App,PayPal
+1171,142,25-10-2025,Mobile App,Credit Card
+1172,317,19-12-2025,Mobile App,Debit Card
+1173,149,02-12-2025,Mobile App,Debit Card
+1174,70,13-10-2025,Website,Credit Card
+1175,326,16-03-2025,Website,Debit Card
+1176,424,30-07-2025,Retail,Debit Card
+1177,281,19-03-2025,Mobile App,Credit Card
+1178,135,05-04-2025,Website,PayPal
+1179,274,07-11-2025,Mobile App,PayPal
+1180,238,29-04-2025,Website,Debit Card
+1181,82,19-12-2025,Marketplace,Credit Card
+1182,515,06-11-2025,Marketplace,PayPal
+1183,383,05-04-2025,Marketplace,Debit Card
+1184,486,12-03-2025,Mobile App,Credit Card
+1185,232,17-01-2025,Marketplace,Credit Card
+1186,277,31-07-2025,Mobile App,PayPal
+1187,208,15-04-2025,Website,Credit Card
+1188,450,12-11-2025,Marketplace,PayPal
+1189,333,23-08-2025,Mobile App,Debit Card
+1190,415,22-01-2025,Marketplace,PayPal
+1191,321,21-07-2025,Website,PayPal
+1192,112,20-08-2025,Marketplace,Credit Card
+1193,252,23-09-2025,Marketplace,PayPal
+1194,41,13-10-2025,Marketplace,PayPal
+1195,51,08-04-2025,Retail,Debit Card
+1196,408,05-06-2025,Retail,Debit Card
+1197,171,05-08-2025,Retail,PayPal
+1198,56,20-12-2025,Mobile App,Debit Card
+1199,463,16-02-2025,Website,Credit Card
+1200,600,23-12-2025,Mobile App,Debit Card
+1201,424,15-06-2025,Marketplace,Credit Card
+1202,184,21-08-2025,Mobile App,Debit Card
+1203,93,09-05-2025,Retail,PayPal
+1204,168,05-03-2025,Website,Credit Card
+1205,461,21-11-2025,Retail,Credit Card
+1206,537,29-12-2025,Marketplace,PayPal
+1207,524,10-11-2025,Mobile App,Debit Card
+1208,564,14-07-2025,Website,Credit Card
+1209,344,17-10-2025,Mobile App,Credit Card
+1210,149,02-04-2025,Website,Debit Card
+1211,316,08-06-2025,Marketplace,Debit Card
+1212,186,02-03-2025,Mobile App,Credit Card
+1213,4,15-11-2025,Retail,Credit Card
+1214,470,12-09-2025,Marketplace,PayPal
+1215,6,08-11-2025,Marketplace,Credit Card
+1216,223,29-10-2025,Marketplace,Debit Card
+1217,420,15-08-2025,Website,PayPal
+1218,7,06-05-2025,Retail,PayPal
+1219,571,17-04-2025,Website,Credit Card
+1220,152,29-01-2025,Retail,Credit Card
+1221,149,17-01-2025,Retail,Debit Card
+1222,90,26-01-2025,Website,Debit Card
+1223,183,24-03-2025,Retail,PayPal
+1224,587,15-10-2025,Mobile App,Debit Card
+1225,593,04-07-2025,Website,Credit Card
+1226,307,15-06-2025,Retail,Debit Card
+1227,70,07-08-2025,Website,Debit Card
+1228,483,10-03-2025,Website,PayPal
+1229,282,18-06-2025,Marketplace,PayPal
+1230,215,23-12-2025,Mobile App,PayPal
+1231,60,25-02-2025,Website,Debit Card
+1232,295,07-08-2025,Retail,Debit Card
+1233,539,22-10-2025,Retail,Credit Card
+1234,577,12-09-2025,Marketplace,Debit Card
+1235,185,09-11-2025,Mobile App,PayPal
+1236,298,10-04-2025,Website,Credit Card
+1237,25,27-08-2025,Website,PayPal
+1238,213,12-11-2025,Marketplace,Debit Card
+1239,47,20-06-2025,Retail,PayPal
+1240,218,06-01-2025,Mobile App,PayPal
+1241,289,11-05-2025,Website,Debit Card
+1242,308,17-09-2025,Retail,Credit Card
+1243,117,18-12-2025,Retail,Debit Card
+1244,406,19-10-2025,Website,Credit Card
+1245,199,19-06-2025,Retail,PayPal
+1246,491,31-08-2025,Website,PayPal
+1247,140,04-09-2025,Mobile App,PayPal
+1248,472,02-10-2025,Retail,Debit Card
+1249,424,29-01-2025,Retail,PayPal
+1250,324,12-10-2025,Website,Credit Card
+1251,592,17-12-2025,Retail,Debit Card
+1252,68,18-03-2025,Retail,Credit Card
+1253,348,12-07-2025,Mobile App,PayPal
+1254,399,06-04-2025,Website,Debit Card
+1255,323,30-12-2025,Website,Debit Card
+1256,424,14-02-2025,Marketplace,Credit Card
+1257,381,20-08-2025,Retail,Credit Card
+1258,538,04-06-2025,Mobile App,Credit Card
+1259,384,20-01-2025,Mobile App,Credit Card
+1260,455,17-09-2025,Website,Debit Card
+1261,513,20-03-2025,Mobile App,Debit Card
+1262,496,26-09-2025,Retail,Debit Card
+1263,147,20-02-2025,Mobile App,Credit Card
+1264,38,24-08-2025,Marketplace,PayPal
+1265,535,01-03-2025,Website,Debit Card
+1266,46,18-12-2025,Website,Debit Card
+1267,479,24-01-2025,Website,PayPal
+1268,320,12-01-2025,Retail,PayPal
+1269,215,14-06-2025,Mobile App,Credit Card
+1270,294,22-05-2025,Retail,Debit Card
+1271,121,20-05-2025,Mobile App,Credit Card
+1272,281,28-02-2025,Website,PayPal
+1273,574,21-09-2025,Website,Credit Card
+1274,556,29-06-2025,Retail,Debit Card
+1275,145,27-12-2025,Retail,PayPal
+1276,251,29-03-2025,Website,Debit Card
+1277,347,04-10-2025,Marketplace,Credit Card
+1278,134,15-01-2025,Marketplace,PayPal
+1279,52,24-02-2025,Marketplace,Credit Card
+1280,89,07-08-2025,Marketplace,Credit Card
+1281,457,12-11-2025,Retail,Debit Card
+1282,341,12-04-2025,Website,Debit Card
+1283,582,09-03-2025,Website,PayPal
+1284,480,19-02-2025,Marketplace,Debit Card
+1285,477,29-08-2025,Mobile App,Credit Card
+1286,148,12-11-2025,Retail,Debit Card
+1287,402,04-04-2025,Retail,Debit Card
+1288,465,07-09-2025,Website,Credit Card
+1289,487,27-02-2025,Retail,Debit Card
+1290,473,29-03-2025,Retail,Debit Card
+1291,589,07-03-2025,Website,Debit Card
+1292,110,16-06-2025,Website,Debit Card
+1293,546,25-08-2025,Marketplace,PayPal
+1294,424,03-05-2025,Mobile App,PayPal
+1295,163,04-09-2025,Marketplace,Credit Card
+1296,349,17-04-2025,Marketplace,Debit Card
+1297,581,25-06-2025,Mobile App,Credit Card
+1298,80,31-12-2025,Marketplace,Credit Card
+1299,475,16-06-2025,Website,Debit Card
+1300,181,07-06-2025,Marketplace,Credit Card
+1301,112,17-12-2025,Marketplace,Debit Card
+1302,507,27-11-2025,Website,Credit Card
+1303,223,13-03-2025,Website,Credit Card
+1304,153,20-08-2025,Retail,Debit Card
+1305,592,17-08-2025,Mobile App,Credit Card
+1306,325,03-06-2025,Retail,Debit Card
+1307,353,15-02-2025,Website,PayPal
+1308,523,26-07-2025,Mobile App,Debit Card
+1309,64,09-07-2025,Website,Credit Card
+1310,574,03-07-2025,Website,Debit Card
+1311,32,01-05-2025,Marketplace,PayPal
+1312,404,17-11-2025,Retail,PayPal
+1313,392,27-07-2025,Marketplace,Debit Card
+1314,559,19-04-2025,Mobile App,Debit Card
+1315,143,07-04-2025,Marketplace,Debit Card
+1316,428,20-03-2025,Retail,PayPal
+1317,129,10-03-2025,Website,Credit Card
+1318,17,15-03-2025,Marketplace,PayPal
+1319,448,11-03-2025,Website,Credit Card
+1320,426,22-08-2025,Marketplace,PayPal
+1321,185,21-08-2025,Marketplace,PayPal
+1322,461,16-07-2025,Retail,Credit Card
+1323,191,06-08-2025,Website,PayPal
+1324,511,02-05-2025,Retail,Debit Card
+1325,560,23-10-2025,Retail,Credit Card
+1326,39,18-10-2025,Marketplace,PayPal
+1327,378,27-02-2025,Marketplace,PayPal
+1328,82,14-03-2025,Retail,Debit Card
+1329,530,10-02-2025,Website,Credit Card
+1330,484,19-11-2025,Website,PayPal
+1331,553,24-10-2025,Retail,PayPal
+1332,55,25-06-2025,Website,Debit Card
+1333,465,20-09-2025,Marketplace,PayPal
+1334,340,04-08-2025,Retail,Debit Card
+1335,297,27-03-2025,Website,PayPal
+1336,312,16-10-2025,Retail,Credit Card
+1337,485,24-10-2025,Mobile App,PayPal
+1338,53,03-12-2025,Retail,PayPal
+1339,28,27-05-2025,Marketplace,Credit Card
+1340,130,16-09-2025,Website,Debit Card
+1341,259,09-03-2025,Retail,Debit Card
+1342,264,08-01-2025,Website,PayPal
+1343,179,30-10-2025,Mobile App,PayPal
+1344,458,09-07-2025,Mobile App,Debit Card
+1345,242,06-09-2025,Mobile App,PayPal
+1346,34,25-06-2025,Website,Credit Card
+1347,158,11-09-2025,Marketplace,Debit Card
+1348,244,05-12-2025,Marketplace,PayPal
+1349,172,18-04-2025,Retail,Credit Card
+1350,271,01-03-2025,Website,Credit Card
+1351,476,24-07-2025,Marketplace,Debit Card
+1352,488,30-09-2025,Mobile App,Debit Card
+1353,400,31-08-2025,Retail,Credit Card
+1354,544,11-08-2025,Website,Debit Card
+1355,460,15-07-2025,Retail,PayPal
+1356,43,19-02-2025,Retail,Debit Card
+1357,280,21-06-2025,Retail,Debit Card
+1358,101,11-05-2025,Marketplace,Debit Card
+1359,248,11-12-2025,Mobile App,PayPal
+1360,346,13-12-2025,Mobile App,Debit Card
+1361,561,06-01-2025,Website,Credit Card
+1362,13,30-07-2025,Website,PayPal
+1363,107,17-12-2025,Marketplace,Debit Card
+1364,225,26-05-2025,Retail,Credit Card
+1365,35,13-01-2025,Website,Credit Card
+1366,223,03-11-2025,Website,PayPal
+1367,123,14-02-2025,Mobile App,Debit Card
+1368,580,05-04-2025,Website,PayPal
+1369,189,10-05-2025,Retail,Debit Card
+1370,78,24-11-2025,Marketplace,Debit Card
+1371,438,21-12-2025,Retail,Debit Card
+1372,166,07-02-2025,Retail,Credit Card
+1373,392,18-07-2025,Retail,Credit Card
+1374,265,16-05-2025,Mobile App,Debit Card
+1375,72,09-09-2025,Mobile App,PayPal
+1376,403,02-04-2025,Marketplace,Credit Card
+1377,148,04-10-2025,Marketplace,Credit Card
+1378,109,15-08-2025,Retail,Credit Card
+1379,36,07-02-2025,Website,PayPal
+1380,257,17-08-2025,Website,Debit Card
+1381,153,01-12-2025,Website,Credit Card
+1382,400,17-05-2025,Mobile App,PayPal
+1383,338,20-07-2025,Website,PayPal
+1384,503,02-09-2025,Marketplace,Debit Card
+1385,72,04-10-2025,Mobile App,Credit Card
+1386,394,19-12-2025,Marketplace,Credit Card
+1387,581,02-10-2025,Retail,Debit Card
+1388,311,25-07-2025,Website,PayPal
+1389,93,07-07-2025,Retail,Credit Card
+1390,471,29-05-2025,Mobile App,Credit Card
+1391,568,21-01-2025,Marketplace,PayPal
+1392,196,03-06-2025,Marketplace,Credit Card
+1393,368,07-09-2025,Website,PayPal
+1394,449,08-04-2025,Mobile App,Credit Card
+1395,198,13-01-2025,Mobile App,Debit Card
+1396,399,02-02-2025,Retail,Debit Card
+1397,547,19-08-2025,Website,Credit Card
+1398,348,29-01-2025,Retail,PayPal
+1399,44,27-07-2025,Website,Credit Card
+1400,536,23-08-2025,Mobile App,PayPal
+1401,594,30-04-2025,Website,Credit Card
+1402,145,08-09-2025,Website,Debit Card
+1403,47,05-05-2025,Mobile App,Credit Card
+1404,177,20-11-2025,Website,Debit Card
+1405,100,22-08-2025,Mobile App,PayPal
+1406,66,24-02-2025,Website,Debit Card
+1407,226,02-02-2025,Mobile App,Debit Card
+1408,346,14-12-2025,Marketplace,Debit Card
+1409,124,17-12-2025,Mobile App,Debit Card
+1410,219,24-01-2025,Mobile App,Debit Card
+1411,65,03-03-2025,Retail,Credit Card
+1412,426,28-03-2025,Retail,PayPal
+1413,169,13-08-2025,Mobile App,PayPal
+1414,42,10-03-2025,Website,PayPal
+1415,386,22-03-2025,Website,Debit Card
+1416,83,04-01-2025,Website,Credit Card
+1417,92,28-12-2025,Retail,Debit Card
+1418,488,21-12-2025,Mobile App,Credit Card
+1419,147,24-11-2025,Retail,PayPal
+1420,462,30-07-2025,Mobile App,Credit Card
+1421,39,02-11-2025,Mobile App,PayPal
+1422,512,10-11-2025,Website,PayPal
+1423,309,28-06-2025,Marketplace,Credit Card
+1424,572,01-05-2025,Mobile App,Credit Card
+1425,543,18-02-2025,Retail,PayPal
+1426,520,23-04-2025,Marketplace,PayPal
+1427,214,22-05-2025,Website,Credit Card
+1428,116,18-03-2025,Marketplace,Debit Card
+1429,181,23-03-2025,Website,Credit Card
+1430,373,26-05-2025,Mobile App,Debit Card
+1431,258,21-06-2025,Marketplace,Credit Card
+1432,107,27-01-2025,Mobile App,Credit Card
+1433,30,06-09-2025,Website,Credit Card
+1434,241,16-08-2025,Retail,Debit Card
+1435,204,13-12-2025,Retail,Credit Card
+1436,113,16-06-2025,Mobile App,Credit Card
+1437,243,31-07-2025,Mobile App,Debit Card
+1438,226,07-02-2025,Marketplace,PayPal
+1439,497,28-01-2025,Marketplace,Credit Card
+1440,222,09-11-2025,Marketplace,Credit Card
+1441,397,11-07-2025,Mobile App,Debit Card
+1442,199,20-11-2025,Retail,Debit Card
+1443,208,21-06-2025,Mobile App,Credit Card
+1444,583,31-01-2025,Retail,Credit Card
+1445,114,27-08-2025,Marketplace,Debit Card
+1446,176,25-06-2025,Mobile App,Debit Card
+1447,161,23-11-2025,Mobile App,PayPal
+1448,567,28-04-2025,Website,Debit Card
+1449,535,08-09-2025,Mobile App,PayPal
+1450,485,25-08-2025,Retail,Credit Card
+1451,439,07-05-2025,Mobile App,Debit Card
+1452,445,24-10-2025,Mobile App,PayPal
+1453,153,21-10-2025,Website,Debit Card
+1454,46,21-01-2025,Marketplace,PayPal
+1455,517,18-01-2025,Marketplace,PayPal
+1456,404,03-09-2025,Website,Debit Card
+1457,508,04-05-2025,Website,PayPal
+1458,13,21-12-2025,Marketplace,Credit Card
+1459,136,03-07-2025,Retail,Credit Card
+1460,93,09-01-2025,Marketplace,PayPal
+1461,313,24-03-2025,Marketplace,PayPal
+1462,598,13-01-2025,Marketplace,Debit Card
+1463,142,27-12-2025,Marketplace,Credit Card
+1464,380,17-11-2025,Marketplace,PayPal
+1465,2,18-11-2025,Website,Debit Card
+1466,341,29-09-2025,Website,Debit Card
+1467,437,19-05-2025,Mobile App,PayPal
+1468,83,14-11-2025,Retail,PayPal
+1469,57,21-09-2025,Retail,Credit Card
+1470,114,16-07-2025,Retail,Debit Card
+1471,42,07-07-2025,Retail,Credit Card
+1472,573,27-12-2025,Website,PayPal
+1473,210,12-03-2025,Retail,Credit Card
+1474,553,28-02-2025,Marketplace,PayPal
+1475,595,26-12-2025,Mobile App,PayPal
+1476,231,14-06-2025,Retail,Debit Card
+1477,516,15-12-2025,Marketplace,Debit Card
+1478,56,02-02-2025,Retail,Debit Card
+1479,464,06-09-2025,Website,Debit Card
+1480,545,14-12-2025,Retail,Debit Card
+1481,377,11-12-2025,Website,Credit Card
+1482,469,14-02-2025,Website,Debit Card
+1483,184,28-05-2025,Website,Credit Card
+1484,169,22-05-2025,Website,PayPal
+1485,152,12-09-2025,Mobile App,Credit Card
+1486,534,18-11-2025,Website,Debit Card
+1487,427,16-12-2025,Mobile App,Debit Card
+1488,356,04-08-2025,Marketplace,PayPal
+1489,22,30-05-2025,Mobile App,Credit Card
+1490,23,29-04-2025,Retail,Debit Card
+1491,593,25-06-2025,Retail,Debit Card
+1492,543,08-10-2025,Marketplace,Debit Card
+1493,312,18-10-2025,Mobile App,Debit Card
+1494,176,14-05-2025,Mobile App,Debit Card
+1495,381,28-05-2025,Website,Credit Card
+1496,362,26-05-2025,Marketplace,Credit Card
+1497,165,31-12-2025,Retail,Credit Card
+1498,180,29-12-2025,Mobile App,Credit Card
+1499,244,01-03-2025,Website,Debit Card
+1500,589,06-03-2025,Marketplace,Debit Card
